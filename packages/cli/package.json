@@ -20,7 +20,7 @@
     "@peculiar/attestation-marvell": "^3.0.0",
     "@peculiar/attestation-yubico": "^3.0.0",
     "@peculiar/x509": "^3.1.0",
-    "commander": "^14.0.3"
+    "commander": "^15.1.0"
   },
   "keywords": [
     "kms",
