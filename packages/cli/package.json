@@ -16,7 +16,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@abraham/reflection": "^0.14.0",
+    "@abraham/reflection": "^0.13.0",
     "@peculiar/attestation-marvell": "^3.0.0",
     "@peculiar/attestation-yubico": "^3.0.0",
     "@peculiar/x509": "^3.1.0",

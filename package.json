@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@abraham/reflection": "^0.14.0",
+    "@abraham/reflection": "^0.13.0",
     "@arethetypeswrong/core": "^0.18.5",
     "@peculiar/webcrypto": "^2.0.0",
     "@types/node": "^26.6.5",
