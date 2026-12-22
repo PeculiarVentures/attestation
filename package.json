@@ -16,12 +16,12 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@abraham/reflection": "^0.13.0",
+    "@abraham/reflection": "^0.14.0",
     "@arethetypeswrong/core": "^0.18.5",
     "@peculiar/webcrypto": "^2.0.0",
     "@types/node": "^26.6.5",
     "@vitest/coverage-v8": "^5.0.5",
-    "oxfmt": "^0.75.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.90.0",
     "tsdown": "^0.23.10",
     "tsx": "^4.23.15",
