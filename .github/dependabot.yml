@@ -11,7 +11,6 @@ updates:
       prefix: chore(deps)
       prefix-development: chore(deps-dev)
     groups:
-      # Majors stay separate PRs: they usually need code changes.
       npm-minor-patch:
         applies-to: version-updates
         update-types:
@@ -22,6 +21,10 @@ updates:
         patterns:
           - "*"
     ignore:
+      # Majors are upgraded by hand. Security updates are not affected.
+      - dependency-name: "*"
+        update-types:
+          - version-update:semver-major
       # 0.14 requires Node.js 22, but the published packages still support Node.js 20.
       - dependency-name: "@abraham/reflection"
         versions:
